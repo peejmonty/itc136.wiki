@@ -6,3 +6,6 @@ This documents how to install Ubuntu on a VM.
 
 2. Drag to your Desktop
 ![Desktop Image](https://github.com/peejmonty/itc136/blob/master/cap1.PNG)
+
+3. Next go to Hyper-V Management and click on "New" and then "New Virtual Machine"
+
