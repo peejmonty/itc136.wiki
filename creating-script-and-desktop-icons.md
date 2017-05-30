@@ -1,0 +1,2 @@
+To make the scrip executable as command put it in the path: (as root copy to /usr/local/bi)
+To make your .desktop files show up as an icon in your application menu in Unity, copy it (as root_ to /usr/share/applications.)
